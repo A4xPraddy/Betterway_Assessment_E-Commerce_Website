@@ -4,6 +4,8 @@ Hey! This is a mini e-commerce app I built with React. It's basically a product 
 
 Made by Prasad Sharad Mitnapure
 
+(Deployed Version Link) - https://a4xpraddy.github.io/Betterway_Assessment_E-Commerce_Website/
+
 ## What it does
 
 You can:
