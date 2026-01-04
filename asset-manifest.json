@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Betterway_Assessment_E-Commerce_Website/static/css/main.eb381b1f.css",
+    "main.js": "/Betterway_Assessment_E-Commerce_Website/static/js/main.f3a3bb4b.js",
+    "index.html": "/Betterway_Assessment_E-Commerce_Website/index.html",
+    "main.eb381b1f.css.map": "/Betterway_Assessment_E-Commerce_Website/static/css/main.eb381b1f.css.map",
+    "main.f3a3bb4b.js.map": "/Betterway_Assessment_E-Commerce_Website/static/js/main.f3a3bb4b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eb381b1f.css",
+    "static/js/main.f3a3bb4b.js"
+  ]
+}
